@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=M.Tech+AI+at+IISc+Bangalore;Machine+Learning+%26+Reinforcement+Learning;AIR+702+in+GATE+DA'25+(Top+1%25))](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=M.Tech+AI+at+IISc+Bangalore;Machine+Learning+%26+Reinforcement+Learning;AIR+155+in+GATE+DA'26)](https://git.io/typing-svg)
 
 </div>
 
@@ -89,8 +89,9 @@ Built an SVM model achieving **90.8% AUC**, with a **7% accuracy improvement** f
 
 ## 🎓 Achievements & Certifications
 
-🥇 **GATE DA 2025**: AIR 702 (Top 1% among 50,000+ candidates)  
-🥈 **GATE CS 2024**: AIR 2578  
+🥇 **GATE DA 2026**: AIR 155  
+🥈 **GATE DA 2025**: AIR 702 (Top 1% among 50,000+ candidates)  
+🥉 **GATE CS 2024**: AIR 2578  
 🔐 **Ethical Hacking Professional (EHP)** – CDAC Noida  
 💼 **Cybersecurity Training** – CDAC Noida (May–June 2024)  
 👨‍💻 **Technical Team Lead** – College Coding Club (2023–2024)
