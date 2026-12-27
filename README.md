@@ -18,13 +18,33 @@
 
 ---
 
-## 💻 LeetCode
+## 🚀 Featured Projects
 
-<div align="center">
+### 🧠 [User Purchase Prediction with an RBF-Kernel SVM](https://github.com/AyushDwi/Using-RBF-kernel-in-SVM-for-user-prediction-)
+**Machine Learning | Classification**  
+Predicts purchases from age and salary with an RBF-kernel SVM in a leak-free scikit-learn pipeline. Scores **0.95 ROC AUC** and **91% accuracy** under 10-fold stratified cross-validation, with `C` and `gamma` tuned by nested cross-validation.
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Ayush_KD?theme=dark&font=Noto%20Sans&ext=heatmap)](https://leetcode.com/u/Ayush_KD/)
+`Python` `scikit-learn` `Pandas` `Matplotlib`
 
-</div>
+### 🏦 [Proactive Client Retention: Bank Churn Prediction](https://github.com/AyushDwi/Proactive_Client_Retention)
+**Machine Learning | Imbalanced Classification**  
+Predicts which of 10,000 bank customers will leave (about 20% do) with SVMs, and compares the original data with undersampling and oversampling. Rebalancing the classes raised churn recall from 0.26 to above 0.7.
+
+`Python` `scikit-learn` `imbalanced-learn` `Seaborn`
+
+### 📰 [Fake News Analysis with NER Features](https://github.com/AyushDwi/NER_fake_news)
+**NLP | Classification & Regression**  
+Turns FakeNewsNet headlines into features (spaCy entity counts for organisations, places and people, headline length and TextBlob sentiment), then uses random forests to classify them as fake or real and to predict how widely they were shared on Twitter.
+
+`Python` `spaCy` `TextBlob` `scikit-learn`
+
+### 📄 [PDF Question Answering API](https://github.com/AyushDwi/Llama_LLM)
+**LLMs | Retrieval-Augmented Generation**  
+A FastAPI service with `/upload` and `/ask` endpoints. LlamaIndex builds a vector index over the uploaded documents, and GPT-3.5 answers questions using only their content.
+
+`Python` `FastAPI` `LlamaIndex` `OpenAI`
+
+**More projects:** [Fraud detection with a random forest](https://github.com/AyushDwi/Fraud-detection-model) · [User management app (React, Express, MongoDB)](https://github.com/AyushDwi/User-Management) · [Dictionary with PHP and MySQL](https://github.com/AyushDwi/Dictionary-using-SQL-and-php)
 
 ---
 
@@ -45,7 +65,14 @@
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+### Web & APIs
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 
 ### Databases & Tools
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -63,13 +90,15 @@
 
 ---
 
-## 🚀 Featured Projects
+## 💻 DSA & LeetCode
 
-### 🧠 [User Purchase Prediction using RBF-SVM](https://github.com/AyushDwi/Using-RBF-kernel-in-SVM-for-user-prediction-)
-**Machine Learning | Classification**  
-Built an SVM model achieving **90.8% AUC**, with a **7% accuracy improvement** from hyperparameter tuning on 10,000+ records.
+<div align="center">
 
-`Python` `scikit-learn` `Pandas` `NumPy` `Matplotlib`
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Ayush_KD?theme=dark&font=Noto%20Sans&ext=heatmap)](https://leetcode.com/u/Ayush_KD/)
+
+**Solutions:** [LeetCode](https://github.com/AyushDwi/Leetcode) · [NeetCode 150](https://github.com/AyushDwi/neetcode-submissions-npu62f3c) · [Pepcoding assignments](https://github.com/AyushDwi/Pepcoding-DSA-assignment-solutions-)
+
+</div>
 
 ---
 
