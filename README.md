@@ -26,12 +26,6 @@ Predicts purchases from age and salary with an RBF-kernel SVM in a leak-free sci
 
 `Python` `scikit-learn` `Pandas` `Matplotlib`
 
-### 👥 [User Management App](https://github.com/AyushDwi/User-Management)
-**Full Stack | MERN**  
-A web app for managing customer records: add, edit and delete contacts, and assign roles (Admin, Manager, Editor, Viewer). React and Material-UI on the frontend, a Node.js and Express REST API, and MongoDB with Mongoose.
-
-`React` `Material-UI` `Node.js` `Express` `MongoDB`
-
 ### 📖 [Dictionary with PHP and MySQL](https://github.com/AyushDwi/Dictionary-using-SQL-and-php)
 **Web | Databases**  
 Looks up a word's meanings, part of speech, syllables, pronunciation and an example sentence in a MySQL database, using PDO with bound parameters.
@@ -58,11 +52,6 @@ Looks up a word's meanings, part of speech, syllables, pronunciation and an exam
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-### Web
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 
 ### Databases & Tools
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
