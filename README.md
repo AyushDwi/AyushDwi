@@ -2,17 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Machine+Learning+%26+AI+Enthusiast;Cybersecurity+Specialist;AIR+702+in+GATE+DA'25+(Top+1%25))](https://git.io/typing-svg)
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=AyushDwi&theme=algolia&no-frame=true&no-bg=false&margin-w=4&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=M.Tech+AI+at+IISc+Bangalore;Machine+Learning+%26+Reinforcement+Learning;AIR+702+in+GATE+DA'25+(Top+1%25))](https://git.io/typing-svg)
 
 </div>
 
@@ -20,25 +10,19 @@
 
 ## 👨‍💻 About Me
 
+🎓 **M.Tech (AI)** @ IISc Bangalore (2026–28)  
 🎓 **B.Tech CSE** @ IIIT Senapati, Manipur | **CGPA: 8.16**  
-🥇 **GATE DA 2025**: AIR 702 (Top 1% among 50,000+ candidates)  
-🥈 **GATE CS 2024**: AIR 2578  
-🔐 **Certified**: Ethical Hacking Professional (EHP) - CDAC Noida  
-🏀 **Sports**: Basketball & Chess Team Captain at Inter-IIIT Sports Meet
-
-💻 Currently exploring **LLMOps**, **Advanced ML**, and **Deep Learning**
+🔬 **Dissertation:** Transfer learning in multi-armed bandits and reinforcement learning, with Prof. Vaibhav Katewa  
+💡 **Core strength:** Classical machine learning  
+📚 **Currently learning:** Reinforcement learning, and practising DSA with NeetCode 150
 
 ---
 
-## 💻 LeetCode Stats
+## 💻 LeetCode
 
 <div align="center">
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Ayush_KD?theme=dark&font=Noto%20Sans&ext=heatmap)
-
-[![Ayush's LeetCode Stats](https://leetcode-stats.vercel.app/api?username=Ayush_KD&theme=dark)](https://leetcode.com/Ayush_KD/)
-
-**139 Problems Solved** | **Contest Rating: 1657** | **Top 17%**
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Ayush_KD?theme=dark&font=Noto%20Sans&ext=heatmap)](https://leetcode.com/u/Ayush_KD/)
 
 </div>
 
@@ -63,10 +47,6 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 
-### Security Tools
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-
 ### Databases & Tools
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -74,6 +54,10 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+### Security Tools
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 
 </div>
 
@@ -83,15 +67,9 @@
 
 ### 🧠 [User Purchase Prediction using RBF-SVM](https://github.com/AyushDwi/Using-RBF-kernel-in-SVM-for-user-prediction-)
 **Machine Learning | Classification**  
-Built SVM model achieving **90.8% AUC** with **7% accuracy improvement** through hyperparameter tuning on 10,000+ records.
+Built an SVM model achieving **90.8% AUC**, with a **7% accuracy improvement** from hyperparameter tuning on 10,000+ records.
 
 `Python` `scikit-learn` `Pandas` `NumPy` `Matplotlib`
-
-### 🤖 Notion MCP Agent with LLM Integration
-**AI/LLM | API Integration | NLP**  
-Terminal-based AI agent for Notion workspace management using Model Context Protocol (MCP) with **95% context retention**.
-
-`Python` `OpenAI API` `Notion API` `NLP`
 
 ---
 
@@ -99,11 +77,11 @@ Terminal-based AI agent for Notion workspace management using Model Context Prot
 
 <div align="center">
 
-![Ayush's GitHub stats](https://github-readme-stats.vercel.app/api?username=AyushDwi&show_icons=true&theme=algolia&hide_border=true)
+<!-- stats.svg and top-langs.svg are generated daily by .github/workflows/update-readme-cards.yml -->
+![GitHub stats](./profile/stats.svg)
+![Top languages](./profile/top-langs.svg)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AyushDwi&layout=compact&theme=algolia&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AyushDwi&theme=algolia&hide_border=true)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=AyushDwi&theme=algolia&hide_border=true)](https://git.io/streak-stats)
 
 </div>
 
@@ -111,12 +89,11 @@ Terminal-based AI agent for Notion workspace management using Model Context Prot
 
 ## 🎓 Achievements & Certifications
 
-🥇 **GATE DA 2025**: AIR 702 - Top 1% nationwide  
+🥇 **GATE DA 2025**: AIR 702 (Top 1% among 50,000+ candidates)  
 🥈 **GATE CS 2024**: AIR 2578  
-🔐 **Ethical Hacking Professional (EHP)** - CDAC Noida  
-🏀 **Captain** - Chess Team at Inter-IIIT Sports Meet (Mar 2024)  
-👨‍💻 **Technical Team Lead** - College Coding Club (2023-2024)  
-💼 **Cybersecurity Training** - CDAC Noida (May-June 2024)
+🔐 **Ethical Hacking Professional (EHP)** – CDAC Noida  
+💼 **Cybersecurity Training** – CDAC Noida (May–June 2024)  
+👨‍💻 **Technical Team Lead** – College Coding Club (2023–2024)
 
 ---
 
@@ -135,7 +112,7 @@ Terminal-based AI agent for Notion workspace management using Model Context Prot
 
 <div align="center">
 
-### 💡 *"Turning data into insights, securing digital frontiers"*
+### 💡 *"Turning data into decisions"*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AyushDwi&color=blueviolet&style=for-the-badge)
 
